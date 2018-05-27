@@ -1,4 +1,4 @@
-# Welcome to the Sistem-Codeigniter-Bootstrap wiki!
+# Welcome to the Codeigniter-Bootstrap wiki!
 
 
 Sistema de coleta de vagas de emprego e encaminhamento de candidatos
