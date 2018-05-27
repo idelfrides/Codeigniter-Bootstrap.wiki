@@ -1,6 +1,6 @@
 IDELFRIDES JORGE
 
-War Machine`br`
+War Machine 
 Never Give Up
 
-[follow me on Github](https://github.com/idelfrides/)
+[Follow me on Github](https://github.com/idelfrides/)
