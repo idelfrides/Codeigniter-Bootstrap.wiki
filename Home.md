@@ -41,7 +41,7 @@ FIRST PART FINISHED DATE: 27th march, 2018.
 
 ------------
 
-@uthors: IDELFRIDES JORGE | ÉRIC VINÍCIUS | GLHAZYANNO BRAGA | JOSÉ MARIA JAIRO
+@uthors: IDELFRIDES JORGE | ÉRIC VINÍCIUS | GLHAZYANNO BRAGA | JAIRO CHAVES
 
 Mail me by idelfridesjorge@alu.ufc.br
 
