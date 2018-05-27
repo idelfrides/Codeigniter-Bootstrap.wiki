@@ -30,7 +30,10 @@ ABOUT BOOTSTRAP:
 
 -- Bootstrap also gives you the ability to easily create responsive designs
 
-**The main layout is located in file index.html:**
+**to see the project working, copy and paste on your browser the url bellow:**
+
+http://localhost/Sistem-Codeigniter-Bootstrap/main/view/
+
 
 
 STARTED PROJECT: 25th May, 2018.
