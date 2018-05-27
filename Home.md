@@ -45,4 +45,4 @@ FIRST PART FINISHED DATE: 13th march, 2018.
 
 Mail me by idelfridesjorge@alu.ufc.br
 
-[obama](https://github.com/idelfrides/Sistem-Codeigniter-Bootstrap/wiki/Home/_edit)
+[obama](https://github.com/idelfrides/Codeigniter-Bootstrap)
