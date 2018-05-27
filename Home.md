@@ -30,10 +30,9 @@ ABOUT BOOTSTRAP:
 
 -- Bootstrap also gives you the ability to easily create responsive designs
 
-**to see the project working, copy and paste on your browser the url bellow:**
+**To see the project working, copy and paste on your browser the url bellow or follow it:**
 
-http://localhost/Sistem-Codeigniter-Bootstrap/main/view/
-
+Project done uri: http://localhost/Sistem-Codeigniter-Bootstrap/main/view/
 
 
 STARTED PROJECT: 25th May, 2018.
