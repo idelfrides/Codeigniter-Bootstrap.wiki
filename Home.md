@@ -1,6 +1,6 @@
 # Welcome to the Codeigniter-Bootstrap wiki!
 
-O projeto consiste em uma   **Aplicação Web**   que ilustre algumas informações sobre cada membro da equipe. Na qual, outras pessoas (uruários) podem enviar mensagem para cada um único membro ou para todos, por meio de um formulário de contato.
+O projeto consiste em uma   **Aplicação Web**   que ilustre algumas informações sobre cada membro da equipe. Na qual, outras pessoas (uruários) podem enviar mensagem para um único membro ou para todos, por meio de um formulário de contato.
 
 ------------
 
