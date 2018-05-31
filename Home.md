@@ -37,11 +37,11 @@ Project done uri: http://localhost/Sistem-Codeigniter-Bootstrap/main/view/
 
 STARTED PROJECT: 25th May, 2018.
 
-FIRST PART FINISHED DATE: 27th march, 2018.
+FIRST PART FINISHED DATE: 30th march, 2018.
 
 ------------
 
-@uthors: IDELFRIDES JORGE | ÉRIC VINÍCIUS | GLHAZYANNO BRAGA | JAIRO CHAVES
+@Contributers: JAIRO CHAVES | ÉRIC VINÍCIUS | GLHAZYANNO BRAGA
 
 Mail me by idelfridesjorge@alu.ufc.br
 
