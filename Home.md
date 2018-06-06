@@ -7,7 +7,7 @@ O projeto consiste em uma   **Aplicação Web**   que ilustre algumas informaç�
 Project: 
 
 This is THIRD ACTIVITY on Web Tecnologies subject - UFC-Sobrl 2018.1.
-In this project we build a web application using a PHP framework, bootstrap 4.0 and others tecnologies
+In this project we build a web application using a PHP framework, bootstrap 4.0 and others tecnologies.
 
 Tecnologies used: HTML5, CSS3, BOOTSTRAP 4.0, PHP 7.0.10,  JAVASCRIPT, jQUERY 3.3.1, POPPER and MYSQL
 
@@ -37,7 +37,7 @@ Project done uri: http://localhost/Sistem-Codeigniter-Bootstrap/main/view/
 
 STARTED PROJECT: 25th May, 2018.
 
-FIRST PART FINISHED DATE: 30th march, 2018.
+FINISHED DATE: 30th march, 2018.
 
 ------------
 
