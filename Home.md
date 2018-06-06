@@ -35,6 +35,7 @@ ABOUT BOOTSTRAP:
 Project done uri: http://localhost/Sistem-Codeigniter-Bootstrap/main/view/
 
 
+
 STARTED PROJECT: 25th May, 2018.
 
 FINISHED DATE: 30th march, 2018.
