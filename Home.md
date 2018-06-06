@@ -4,7 +4,7 @@ O projeto consiste em uma   **Aplicação Web**   que ilustre algumas informaç�
 
 ------------
 
-Project: 
+### # **Project: **
 
 This is THIRD ACTIVITY on Web Tecnologies subject - UFC-Sobrl 2018.1.
 In this project we build a web application using a PHP framework, bootstrap 4.0 and others tecnologies.
@@ -18,7 +18,7 @@ Framework: CodeIgniter 3.1.8  -->
 
 ***
 
-ABOUT BOOTSTRAP:
+### **ABOUT BOOTSTRAP:**
 
 -- Bootstrap 4 is the newest version of Bootstrap, which is the most popular HTML, CSS, and JavaScript framework for developing responsive, mobile-first websites.
 
